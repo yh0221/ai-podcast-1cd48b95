@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI 브리핑</title>
+    <link>https://yh0221.github.io/ai-podcast-1cd48b95/</link>
+    <description>매일 아침 구글 드라이브 AI-Podcast 폴더에 올라오는 AI 업계 브리핑을 그대로 듣는 개인용 팟캐스트. 전날 밤사이 주요 AI 뉴스 세 줄을 3분 남짓으로 정리한다.</description>
+    <language>ko</language>
+    <lastBuildDate>Sat, 19 Dec 2026 07:29:24 +0900</lastBuildDate>
+    <generator>sync_podcast_feed.py</generator>
+    <itunes:author>AI 비서</itunes:author>
+    <itunes:summary>매일 아침 구글 드라이브 AI-Podcast 폴더에 올라오는 AI 업계 브리핑을 그대로 듣는 개인용 팟캐스트. 전날 밤사이 주요 AI 뉴스 세 줄을 3분 남짓으로 정리한다.</itunes:summary>
+    <itunes:subtitle>매일 아침 3분, 오늘의 AI 소식</itunes:subtitle>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/cover.png"/>
+    <itunes:owner>
+      <itunes:name>AI 비서</itunes:name>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+    <item>
+      <title>12월 19일 (토) · AI 브리핑</title>
+      <itunes:title>12월 19일 (토) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-19.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:29:24 +0900</pubDate>
+      <description>구글 제미나이 헬륨은 단가를 유지한 채 출력 토큰을 줄여 실제 비용을 낮추겠다고 했고, 오픈에이아이 지피티 라이브 일 점 이는 카메라와 화면을 보며 대화하기 시작했어.
+
+인공지능 기본법 개정안은 병원·은행·채용 기업의 사전 고지와 사람 감독 의무를 새로 만들려는 방향이야.
+
+소비자물가지수에 인공지능 구독료가 들어가고 전월세 가중치가 커져, 구독료가 생활비 통계로 취급되기 시작했어.</description>
+      <itunes:summary>구글 제미나이 헬륨은 단가를 유지한 채 출력 토큰을 줄여 실제 비용을 낮추겠다고 했고, 오픈에이아이 지피티 라이브 일 점 이는 카메라와 화면을 보며 대화하기 시작했어.
+
+인공지능 기본법 개정안은 병원·은행·채용 기업의 사전 고지와 사람 감독 의무를 새로 만들려는 방향이야.
+
+소비자물가지수에 인공지능 구독료가 들어가고 전월세 가중치가 커져, 구독료가 생활비 통계로 취급되기 시작했어.</itunes:summary>
+      <itunes:duration>00:03:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-19.mp3" length="3302372" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12월 18일 (금) · AI 브리핑</title>
+      <itunes:title>12월 18일 (금) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-18.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:29:34 +0900</pubDate>
+      <description>미스트랄이 작은 오픈 모델 두 종을 공개했고, 앤스로픽은 말로 쓰고 작업을 맡기는 클로드 기능을 넓혔어.
+
+카카오 톡톡박사는 이틀 만에 가입자 백만 명을 넘겼지만, 실제 하루 사용자와는 다른 숫자야.
+
+코스피는 오천백 선을 회복했고, 유럽중앙은행은 올해 세 번째 금리 인상을 했어.</description>
+      <itunes:summary>미스트랄이 작은 오픈 모델 두 종을 공개했고, 앤스로픽은 말로 쓰고 작업을 맡기는 클로드 기능을 넓혔어.
+
+카카오 톡톡박사는 이틀 만에 가입자 백만 명을 넘겼지만, 실제 하루 사용자와는 다른 숫자야.
+
+코스피는 오천백 선을 회복했고, 유럽중앙은행은 올해 세 번째 금리 인상을 했어.</itunes:summary>
+      <itunes:duration>00:03:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-18.mp3" length="3115748" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12월 17일 (목) · AI 브리핑</title>
+      <itunes:title>12월 17일 (목) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-17.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:29:24 +0900</pubDate>
+      <description>구글이 보고 듣고 말하기를 동시에 하는 제미나이 라이브 듀플렉스 1과 기업용 음성 에이전트 모델 라이브 1을 공개했어.
+
+카카오는 사업자 채널과 쇼핑몰을 잇는 카나나 비즈니스 커넥트를 내놨고, 결제는 이용자가 직접 승인하는 방식을 택했어.
+
+구글의 보안 전용 타이타늄은 승인된 기관에만 열렸고, 클로드는 아웃룩·워드 업데이트에서도 발송 전 사람 확인을 남겼어.</description>
+      <itunes:summary>구글이 보고 듣고 말하기를 동시에 하는 제미나이 라이브 듀플렉스 1과 기업용 음성 에이전트 모델 라이브 1을 공개했어.
+
+카카오는 사업자 채널과 쇼핑몰을 잇는 카나나 비즈니스 커넥트를 내놨고, 결제는 이용자가 직접 승인하는 방식을 택했어.
+
+구글의 보안 전용 타이타늄은 승인된 기관에만 열렸고, 클로드는 아웃룩·워드 업데이트에서도 발송 전 사람 확인을 남겼어.</itunes:summary>
+      <itunes:duration>00:03:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-17.mp3" length="2981732" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12월 16일 (수) · AI 브리핑</title>
+      <itunes:title>12월 16일 (수) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-16.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:52 +0900</pubDate>
+      <description>네이버 버드가 오늘 오전 쇼핑·지도·예약·결제를 잇는 개인용 에이전트로 출격해 국내 에이전트 경쟁이 실제 실행 단계로 넘어갔어.
+
+구글은 리리아 4로 곡의 구간·악기만 고치는 음악 편집을 열고, 플로 에이전트로 최대 60초 멀티샷 영상 제작까지 한 흐름에 묶었어.
+
+클로드 세일즈포스 플러그인이 팀·엔터프라이즈에 정식 출시돼 37개 영업 스킬을 제공하지만, 권한과 쓰기 승인 설정 확인이 중요해.</description>
+      <itunes:summary>네이버 버드가 오늘 오전 쇼핑·지도·예약·결제를 잇는 개인용 에이전트로 출격해 국내 에이전트 경쟁이 실제 실행 단계로 넘어갔어.
+
+구글은 리리아 4로 곡의 구간·악기만 고치는 음악 편집을 열고, 플로 에이전트로 최대 60초 멀티샷 영상 제작까지 한 흐름에 묶었어.
+
+클로드 세일즈포스 플러그인이 팀·엔터프라이즈에 정식 출시돼 37개 영업 스킬을 제공하지만, 권한과 쓰기 승인 설정 확인이 중요해.</itunes:summary>
+      <itunes:duration>00:03:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-16.mp3" length="3130340" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12월 15일 (화) · AI 브리핑</title>
+      <itunes:title>12월 15일 (화) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-15.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:29:55 +0900</pubDate>
+      <description>모두의 AI가 오늘 오전 10시 에이닷올·톡톡박사·이음큐브로 정식 오픈하고, 구글 제미나이 에이전트도 한국 포함 4개국에 무료로 풀리기 시작했어.
+
+오픈AI 스카이다이브는 맥을 실시간으로 다루며 기존보다 17배 빠르다고 밝혔고, 앤스로픽은 삼성SDS 등 국내 4사를 통해 클로드 판매망을 넓혀.
+
+오라클은 클라우드 매출이 80% 늘었지만 설비 투자 부담으로 잉여현금흐름이 마이너스 244억 달러를 기록해 AI 수요와 현금 소모가 함께 드러났어.</description>
+      <itunes:summary>모두의 AI가 오늘 오전 10시 에이닷올·톡톡박사·이음큐브로 정식 오픈하고, 구글 제미나이 에이전트도 한국 포함 4개국에 무료로 풀리기 시작했어.
+
+오픈AI 스카이다이브는 맥을 실시간으로 다루며 기존보다 17배 빠르다고 밝혔고, 앤스로픽은 삼성SDS 등 국내 4사를 통해 클로드 판매망을 넓혀.
+
+오라클은 클라우드 매출이 80% 늘었지만 설비 투자 부담으로 잉여현금흐름이 마이너스 244억 달러를 기록해 AI 수요와 현금 소모가 함께 드러났어.</itunes:summary>
+      <itunes:duration>00:03:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-15.mp3" length="3471102" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>12월 14일 (월) · AI 브리핑</title>
+      <itunes:title>12월 14일 (월) · AI 브리핑</itunes:title>
+      <link>https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-14.mp3</link>
+      <guid isPermaLink="false">ai-briefing-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 16:47:34 +0900</pubDate>
+      <description>국산 AI 서비스 '모두의 AI'가 전화·메신저·TV 채널로 공개됐고, 메타는 왓츠앱에서 타사 범용 AI 비서 제한을 본격 적용했엉.
+
+MS 애저 글로벌 장애는 서울·부산 리전까지 번졌다가 약 11시간 만에 사실상 복구 단계에 들어갔엉.
+
+코스피는 1.32% 반등해 5131.24로 마감했고, 이상민 전 장관 징역 9년이 확정돼 내란 관련 첫 확정판결이 나왔엉.</description>
+      <itunes:summary>국산 AI 서비스 '모두의 AI'가 전화·메신저·TV 채널로 공개됐고, 메타는 왓츠앱에서 타사 범용 AI 비서 제한을 본격 적용했엉.
+
+MS 애저 글로벌 장애는 서울·부산 리전까지 번졌다가 약 11시간 만에 사실상 복구 단계에 들어갔엉.
+
+코스피는 1.32% 반등해 5131.24로 마감했고, 이상민 전 장관 징역 9년이 확정돼 내란 관련 첫 확정판결이 나왔엉.</itunes:summary>
+      <itunes:duration>00:03:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://yh0221.github.io/ai-podcast-1cd48b95/f/5e3008519bf4efee4ad359c54c62292c/episodes/2026-12-14.mp3" length="2918910" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
